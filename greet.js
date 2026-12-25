@@ -1,7 +1,8 @@
 'use strict';
 
 function greet(name) {
-  return `Hello, ${name}!`;
+  const target = name === undefined || name === '' ? 'World' : name;
+  return `Hello, ${target}!`;
 }
 
 module.exports = greet;
