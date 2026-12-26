@@ -1,7 +1,9 @@
 'use strict';
 
 function farewell(name) {
-  const target = name === undefined || name === '' ? 'World' : name;
+  const isMissing =
+    name === undefined || name === null || (typeof name === 'string' && name.trim() === '');
+  const target = isMissing ? 'World' : name;
   return `Goodbye, ${target}!`;
 }
 
